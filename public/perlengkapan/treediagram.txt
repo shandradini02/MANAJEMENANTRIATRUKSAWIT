@@ -1,0 +1,394 @@
+MANAJEMENANTRIANTRUKSAWIT/
+
+│
+
+├── app/
+
+│   ├── Http/
+
+│   │   ├── Controllers/
+
+│   │   │   │
+
+│   │   │   ├── Auth/
+
+│   │   │   │   ├── ControllerAuthUser.php
+
+│   │   │   │   └── ControllerLogout.php
+
+│   │   │   │
+
+│   │   │   ├── Dashboard/
+
+│   │   │   │   ├── ControllerDashboardAdmin.php
+
+│   │   │   │   └── ControllerDashboardPegawai.php
+
+│   │   │   │
+
+│   │   │   ├── Master/
+
+│   │   │   │   ├── ControllerUser.php
+
+│   │   │   │   ├── ControllerSopir.php
+
+│   │   │   │   ├── ControllerTruk.php
+
+│   │   │   │   └── ControllerLokasi.php
+
+│   │   │   │
+
+│   │   │   ├── Transaksi/
+
+│   │   │   │   ├── ControllerAntrian.php
+
+│   │   │   │   ├── ControllerTimbangan.php
+
+│   │   │   │   └── ControllerBongkar.php
+
+│   │   │   │
+
+│   │   │   ├── Laporan/
+
+│   │   │   │   └── ControllerLaporan.php
+
+│   │   │   │
+
+│   │   │   └── Landing/
+
+│   │   │       └── ControllerLanding.php
+
+│   │   │
+
+│   │   └── Middleware/
+
+│   │       ├── AdminMiddleware.php
+
+│   │       ├── PegawaiMiddleware.php
+
+│   │       └── RoleMiddleware.php
+
+│   │
+
+│   ├── Models/
+
+│   │   ├── ModelUser.php
+
+│   │   ├── ModelSopir.php
+
+│   │   ├── ModelTruk.php
+
+│   │   ├── ModelAntrian.php
+
+│   │   ├── ModelTimbangan.php
+
+│   │   ├── ModelBongkar.php
+
+│   │   └── ModelLokasi.php
+
+│   │
+
+│   └── Providers/
+
+│
+
+├── database/
+
+│   ├── migrations/
+ 
+
+│   │   └── databaseapktable.php 
+
+│   │
+
+│   └── seeders/
+
+│       ├── DatabaseSeeder.php
+
+│       ├── UserSeeder.php
+
+│       ├── SopirSeeder.php
+
+│       ├── TrukSeeder.php
+
+│       └── LokasiSeeder.php
+
+│
+
+├── public/
+
+│   ├── dist/
+
+│   │   └── AdminLTE/
+
+│   ├── plugins/
+
+│   └── index.php
+
+│
+
+├── resources/
+
+│   ├── views/
+
+│   │   │
+
+│   │   ├── layouts/
+
+│   │   │   ├── admin/
+
+│   │   │   │   ├── footer.blade.php
+
+│   │   │   │   ├── sidebar.blade.php
+
+│   │   │   │   └── navbar.blade.php
+
+│   │   │   │
+
+│   │   │   ├── pegawai/
+
+│   │   │   │   ├── footer.blade.php
+
+│   │   │   │   ├── sidebar.blade.php
+
+│   │   │   │   └── navbar.blade.php
+
+│   │   │   │
+
+│   │   │   ├── landing/
+
+│   │   │   │   ├── footer.blade.php
+
+│   │   │   │   └── navbar.blade.php
+
+│   │   │   │
+
+│   │   │   ├── appadmin.blade.php
+
+│   │   │   ├── apppegawai.blade.php
+
+│   │   │   └── applanding.blade.php
+
+│   │   │
+
+│   │   ├── admin/
+
+│   │   │   │
+
+│   │   │   ├── dashboard/
+
+│   │   │   │   └── admin.blade.php
+
+│   │   │   │
+
+│   │   │   ├── pengguna/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── sopir/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── truk/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── antrian/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── timbangan/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── bongkar/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── lokasi/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   └── laporan/
+
+│   │   │       └── index.blade.php
+
+│   │   │
+
+│   │   ├── pegawai/
+
+│   │   │   │
+
+│   │   │   ├── dashboard/
+
+│   │   │   │   └── dashboardpegawai.blade.php
+
+│   │   │   │
+
+│   │   │   ├── sopir/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── truk/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── antrian/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── timbangan/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   │   ├── create.blade.php
+
+│   │   │   │   ├── edit.blade.php
+
+│   │   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   ├── bongkar/
+
+│   │   │   │   ├── index.blade.php
+
+│   │   │   ├── create.blade.php
+
+│   │   │   ├── edit.blade.php
+
+│   │   │   └── show.blade.php
+
+│   │   │   │
+
+│   │   │   └── laporan/
+
+│   │   │       └── index.blade.php
+
+│   │   │
+
+│   │   ├── landing/
+
+│   │   │   ├── home.blade.php
+
+│   │   │   ├── tentang.blade.php
+
+│   │   │   ├── kontak.blade.php
+
+│   │   │   └── layanan.blade.php
+
+│   │   │
+
+│   │   ├── auth/
+
+│   │   │   └── loginuser.blade.php
+
+│   │   │
+
+│   │   └── errors/
+
+│   │       ├── 404.blade.php
+
+│   │       ├── 403.blade.php
+
+│   │       └── 500.blade.php
+
+│   │
+
+│   └── ...
+
+│
+
+├── routes/
+
+│   ├── web.php
+
+│   └── auth.php
+
+│
+
+├── storage/
+
+├── tests/
+
+└── .env
